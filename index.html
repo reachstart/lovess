@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>Love 💖</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="container">
+    <h1>អូនស្រឡាញ់បងអត់?💕</h1>
+
+    <div class="btn-area">
+      <button id="noBtn">No</button>
+      <button id="yesBtn">Yes</button>
+    </div>
+
+    <img class="cat"
+      src="https://iili.io/qK3ZAXt.png">
+  </div>
+
+  <audio id="myVoice" autoplay muted>
+  <source src="voice.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+document.body.addEventListener("click", () => {
+  const audio = document.getElementById("myVoice");
+  audio.muted = false;
+  audio.play();
+}, { once: true });
+</script>
+
+
+  <script src="script.js"></script>
+</body>
+</html>

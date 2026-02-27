@@ -1,0 +1,110 @@
+:root {
+  --blue: #007aff;
+  --red: #ff3b30;
+  --pink: #ff4d6d;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+  font-family: -apple-system, BlinkMacSystemFont, system-ui;
+  background: url("https://4kwallpapers.com/images/wallpapers/peach-cat-goma-cat-768x1024-10116.png")
+              center / cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+/* Glass Card */
+#container {
+  width: 90%;
+  max-width: 350px;
+  height: 500px;
+  background: rgba(255,255,255,.15);
+  backdrop-filter: blur(25px);
+  border-radius: 32px;
+  box-shadow: 0 30px 60px rgba(0,0,0,.35);
+  border: 1px solid rgba(255,255,255,.25);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+}
+
+h1 {
+  color: #fff;
+  margin-top: 50px;
+  font-size: 26px;
+  text-shadow: 0 2px 8px rgba(0,0,0,.3);
+}
+
+.btn-area {
+  width: 100%;
+  height: 140px;
+  position: relative;
+  margin-top: 20px;
+}
+
+button {
+  position: absolute;
+  padding: 14px 28px;
+  border-radius: 18px;
+  border: none;
+  font-size: 18px;
+  font-weight: 600;
+  color: #fff;
+  transition: transform .25s ease;
+}
+
+#yesBtn {
+  background: var(--blue);
+  right: 15%;
+  top: 40px;
+}
+
+#noBtn {
+  background: var(--red);
+  left: 15%;
+  top: 40px;
+}
+
+.cat {
+  width: 150px;
+  position: absolute;
+  bottom: 35px;
+  pointer-events: none;
+}
+
+/* Slideshow image */
+#slideshow {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  max-width: 90vw;
+  max-height: 55vh;
+  border-radius: 20px;
+  box-shadow: 0 20px 50px rgba(241, 57, 186, 0.5);
+  z-index: 5;
+  transition: opacity .4s ease;
+}
+
+/* Falling text */
+.falling-text {
+  position: absolute;
+  top: -50px;
+  white-space: nowrap;
+  word-break: keep-all;
+  font-size: 18px;
+  font-weight: 600;
+  font-family: -apple-system, system-ui;
+  color: var(--pink);
+  text-shadow: 0 2px 6px rgba(255, 91, 91, 0.747);
+  pointer-events: none;
+  z-index: 20;
+}
